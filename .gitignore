@@ -15,3 +15,6 @@ frontend/.env
 .DS_Store
 Thumbs.db
 *.log
+
+# Vite cache
+frontend/.vite/
