@@ -163,5 +163,5 @@ Frontend:
 Backend:
 - `uvicorn app.main:app --reload`
 
-Linke:
+Link:
 - https://sms-frontend-s0pu.onrender.com/
